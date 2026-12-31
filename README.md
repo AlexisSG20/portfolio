@@ -20,11 +20,6 @@ Repositorio índice con mis proyectos destacados en SQL/Bases de Datos y Desarro
   Landing + menú responsive (mobile-first).  
   👉 https://github.com/AlexisSG20/web-restaurante
 
-## 🌐 Portfolio Web (Demo)
-- **Web Portfolio (WordPress + Elementor + Astra + Spectra + WPForms + SMTP)**  
-  Demo publicada en Netlify (export de WordPress).  
-  👉 https://alexis-portfolio-cv.netlify.app
-
 ---
 
 ## 🗄️ SQL / Bases de Datos
